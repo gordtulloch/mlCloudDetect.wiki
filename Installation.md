@@ -44,3 +44,13 @@ Then use the following commands to enable and run your service.
 Ensure your service is running as follows:
 
     systemctl --user status mlCloudDetect
+
+## Running mlCloudDetect under Windows 
+If you don't want to run mlCloudDetect under Python directly there is a Windows version as an exe file created under PyInstaller that incorporates these requirements, so if that works for you please download the exe file from:
+
+Version 1.0.1 
+mlCloudDetect.1.0.1.exe [https://1drv.ms/u/s!AuTKPznBac46gpkthDp0epvXJUWhbA?e=XkSxLn]
+
+also required:
+* keras_model.h5           https://1drv.ms/u/s!AuTKPznBac46gpkw5jJx6PxWMKyU0A?e=EI8HKB
+* labels.txt               https://1drv.ms/t/s!AuTKPznBac46gpkvcaCE3Bd_3ebYRA?e=lCADVp
