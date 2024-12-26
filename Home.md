@@ -1,5 +1,5 @@
 Welcome to the mlCloudDetect wiki!
 
-![Sample Allsky Image with Cloud Detection](./docs/sample.png)
+![Sample Allsky Image with Cloud Detection](https://github.com/gordtulloch/mlCloudDetect/raw/main/docs/sample.png)
 
 The mlCloudDetect software provides Cloud Detection using AllSky Cameras. This software will examine images from any allsky camera that can produce an image on disk at a known location. For indi-allsky, the software will load the latest image location from the database. Using Machine Learning, the software compares the most recent image with it's training model to produce a file that will tell you whether the sky is cloudy or clear. For observatories that means open the roof or not. The software also supports pending states where it will delay opening or closing so the observatory isn't constantly opening and closing all night! All messages and configuration is set using an INI file. Also included is a program to train a new model based on your images from your allskycam. Just capture JPG images from your camera into a folder with two sub-folders Clear and Cloudy with the appropriate images in them, and the code will train a new model specific to your sky conditions. This is especially important for dark sky sites where clouds are usually dark, not lit up by lights in my Bortle 8 location.
